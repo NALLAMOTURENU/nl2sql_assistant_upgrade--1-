@@ -1,0 +1,25 @@
+streamlit
+python-dotenv
+sqlalchemy
+langchain
+langchain-community
+langchain-openai
+pandas
+duckdb
+duckdb-engine
+psycopg2-binary
+pyodbc
+# python-oracledb
+snowflake-sqlalchemy
+snowflake-connector-python
+google-cloud-bigquery
+sqlalchemy-redshift
+clickhouse-sqlalchemy
+clickhouse-driver
+ibm_db_sa
+sqlalchemy-cockroachdb
+elasticsearch-dbapi
+taospy
+PyHive
+
+
